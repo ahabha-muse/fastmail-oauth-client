@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/ahabha-muse/fastmail-oauth-client/main/client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/ahabha-muse/fastmail-oauth-client@main/client-metadata.json",
   "client_name": "Fastmail OAuth Test (bug bounty)",
   "redirect_uris": [
     "http://localhost/callback"
@@ -11,7 +11,7 @@
   "response_types": [
     "code"
   ],
-  "scope": "urn:ietf:params:jmap:core urn:ietf:params:jmap:mail",
+  "scope": "urn:ietf:params:oauth:scope:mail",
   "token_endpoint_auth_methods_supported": [
     "none"
   ],
