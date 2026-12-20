@@ -2,7 +2,7 @@
   "client_id": "https://cdn.jsdelivr.net/gh/ahabha-muse/fastmail-oauth-client@main/client-metadata.json",
   "client_name": "Fastmail OAuth Test (bug bounty)",
   "redirect_uris": [
-    "http://localhost:8080/callback"
+    "http://localhost/callback"
   ],
   "grant_types": [
     "authorization_code",
